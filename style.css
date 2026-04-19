@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 300px;
+    margin: auto;
+    text-align: center;
+}
+
+li {
+    list-style: none;
+    padding: 10px;
+    background: white;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
